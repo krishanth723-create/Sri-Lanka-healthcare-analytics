@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+plotly
+world_bank_data
+scikit-learn
